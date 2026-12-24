@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" data-mode="light" data-accent="blue">
+<html lang="he" dir="rtl" data-mode="light" data-accent="blue">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>KNOXS VISION</title>
-<meta name="description" content="A Windows color filter for games: presets, a live tone curve, Windows FPS boosts and a custom crosshair. Free to use, with an optional one-time Pro upgrade.">
+<title>KNOXS VISION - פילטר צבע למשחקים ב-Windows</title>
+<meta name="description" content="פילטר צבע ל-Windows בשביל משחקים: מצבים מוכנים, עקומת גוונים חיה, שיפורי FPS וכוונת אישית. חינם, עם שדרוג Pro בתשלום אחד למי שרוצה.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="any" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Rubik:wght@400;500;600;700;800&subset=hebrew,latin&display=swap" rel="stylesheet">
 <script>
 document.documentElement.classList.add('js');
+try{const q=new URLSearchParams(location.search).get('lang'),l=q==='en'||q==='he'?q:localStorage.getItem('knoxs-lang');if(l==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr'}}catch(e){}
 try{const d=document.documentElement.dataset,n=new Date(),s=localStorage.getItem('knoxs-snow');if(s==='1'||(s!=='0'&&(n.getMonth()===11||(n.getMonth()===0&&n.getDate()<3))))d.xmas='1'}catch(e){}
 </script>
 <style>
@@ -35,7 +36,7 @@ try{const d=document.documentElement.dataset,n=new Date(),s=localStorage.getItem
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%;cursor:var(--cn)}
 html:active{cursor:var(--cp)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Plus Jakarta Sans",Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Plus Jakarta Sans",Rubik,Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 a,button,summary,label[for],.cmp input{cursor:var(--ch)}a:active,button:active,summary:active,.cmp input:active{cursor:var(--cp)}output,code{cursor:text}
 h1,h2,h3{margin:0;letter-spacing:-.03em;line-height:1.06;text-wrap:balance;font-weight:700}
 h2{font-size:clamp(32px,4.6vw,56px)}h3{font-size:21px;line-height:1.25;letter-spacing:-.02em}
@@ -262,122 +263,141 @@ footer .notice{color:var(--ink);max-width:70ch}footer details{margin-top:18px;ma
 @media(max-width:760px){.top .wrap{gap:10px;height:64px}.top .btn,.top .sw{display:none}.brand>span:last-child{display:none}
 .hero .duo,.lab .head,.two,.fgrid,.facts dl,.cards{grid-template-columns:1fr}.logo{order:-1;width:min(70vw,280px)}.two{gap:72px}.cmp{aspect-ratio:4/3}.tabs{grid-template-columns:1fr}.hero .win .pic,.show .pic{aspect-ratio:1/1.050}.pic img{object-position:0 0}
 .facts::before{right:-60%;opacity:.4}.cards{margin-top:40px}.card{padding:26px 24px}.gifts img{width:170px}.gifts img:last-child{width:130px}table{font-size:14px}th,td{padding-inline:6px;height:60px}th:first-child{width:42%}td .ck{display:none}[data-xmas="1"] .gar{margin-bottom:-12px}.cta .btn{flex:1 1 100%}}
+/* Hebrew (right to left) and the language button */
+[lang=en] .l-he,[lang=he] .l-en{display:none}
+[dir=rtl] :is(h1,h2,h3,strong,.brand,.card h3,.tabs strong,.facts dt){letter-spacing:-.012em}[dir=rtl] h2,[dir=rtl] .hero h1{line-height:1.12}
+[dir=rtl] .hero h1 span{padding:.02em .04em .1em;margin:-.02em 0 -.1em}
+.lang{min-width:44px;height:38px;padding:0 14px;border:0;border-radius:19px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line2),inset 0 1px 0 var(--hi);font-weight:700;font-size:14px;transition:transform .4s var(--spring),box-shadow .2s}
+.lang:hover{transform:translateY(-1px);box-shadow:inset 0 0 0 1px var(--link)}.lang:active{transform:scale(.94)}
+[dir=rtl] .go:not(.dn){transform:scaleX(-1)}
+[dir=rtl] .hero::before{right:auto;left:-12%}
+[dir=rtl] .tabs button:hover{transform:translateX(-4px)}[dir=rtl] .tabs button[aria-selected=true]{transform:none}
+[dir=rtl] .facts::before{right:auto;left:-14%;scale:-1 1}[dir=rtl] .facts::after{background:linear-gradient(270deg,#0C0D0E 24%,rgba(12,13,14,.45))}
+[dir=rtl] .tab::before,[dir=rtl] .tab::after{right:auto;left:0}
+[dir=rtl] footer a:hover{transform:translateX(-3px)}
+.sum{direction:ltr;text-align:left}.mono{direction:ltr;unicode-bidi:isolate}
+@media(max-width:1180px){[dir=rtl] .menu nav{right:auto;left:0}}
+@media(max-width:760px){[dir=rtl] .facts::before{right:auto;left:-60%}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">דילוג לתוכן</a>
 <canvas id="snow" aria-hidden="true"></canvas>
 <header class="top"><div class="wrap">
-  <a class="brand" href="#main" aria-label="KNOXS VISION, back to top"><span class="mark"><img class="ring" src="assets/ring.webp" alt="" width="460" height="460"><img class="hat" src="assets/hat.webp" alt="" width="460" height="398"></span><span>KNOXS VISION</span></a>
-  <nav class="links" aria-label="Main"><i class="pill" aria-hidden="true"></i><a href="#showcase">In the app</a><a href="#membership">Free and Pro</a><a href="#setup">Setup</a><a href="#verify">Verify</a></nav>
+  <a class="brand" href="#main" aria-label="KNOXS VISION, חזרה למעלה"><span class="mark"><img class="ring" src="assets/ring.webp" alt="" width="460" height="460"><img class="hat" src="assets/hat.webp" alt="" width="460" height="398"></span><span>KNOXS VISION</span></a>
+  <nav class="links" aria-label="ראשי"><i class="pill" aria-hidden="true"></i><a href="#showcase">בתוך האפליקציה</a><a href="#membership">חינם ו-⁠Pro</a><a href="#setup">התקנה</a><a href="#verify">אימות הקובץ</a></nav>
   <div class="look">
-    <button class="xb" type="button" data-xmas aria-label="Christmas Edition" title="Christmas Edition"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.340 7l17.320 10M3.340 17L20.660 7M9.500 3.500L12 6l2.500-2.500M9.500 20.500L12 18l2.500 2.500M3.300 10.400l3.500-.9-1-3.400M20.700 13.600l-3.500.9 1 3.400M3.300 13.600l3.500.9-1 3.400M20.700 10.400l-3.500-.9 1-3.400"/></svg></button>
+    <button class="lang" type="button" id="lang" lang="en" aria-label="Switch to English">English</button>
+    <button class="xb" type="button" data-xmas aria-label="מהדורת כריסמס" title="מהדורת כריסמס"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.340 7l17.320 10M3.340 17L20.660 7M9.500 3.500L12 6l2.500-2.500M9.500 20.500L12 18l2.500 2.500M3.300 10.400l3.500-.9-1-3.400M20.700 13.600l-3.500.9 1 3.400M3.300 13.600l3.500.9-1 3.400M20.700 10.400l-3.500-.9 1-3.400"/></svg></button>
   </div>
-  <a class="btn" href="KNOXS_VISION_v4.0.1_Win64.zip" download>Download<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a>
-  <details class="menu"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Mobile"><a href="#showcase">In the app</a><a href="#membership">Free and Pro</a><a href="#setup">Setup</a><a href="#verify">Verify</a><a href="KNOXS_VISION_v4.0.1_Win64.zip" download>Download ZIP</a></nav></details>
+  <a class="btn" href="KNOXS_VISION_v4.0.1_Win64.zip" download>הורדה<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a>
+  <details class="menu"><summary aria-label="תפריט"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="תפריט נייד"><a href="#showcase">בתוך האפליקציה</a><a href="#membership">חינם ו-⁠Pro</a><a href="#setup">התקנה</a><a href="#verify">אימות הקובץ</a><a href="KNOXS_VISION_v4.0.1_Win64.zip" download>הורדת ZIP</a></nav></details>
 </div></header>
 
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="duo"><div>
-  <h1 aria-label="See more of the game."><span aria-hidden="true"><b style="--i:0">See</b></span> <span aria-hidden="true"><b class="tint" style="--i:1">more</b></span> <span aria-hidden="true"><b style="--i:2">of</b></span> <span aria-hidden="true"><b style="--i:3">the</b></span> <span aria-hidden="true"><b style="--i:4">game.</b></span></h1>
-  <p class="lede">KNOXS VISION is a color filter for your whole Windows screen. Pick a preset, press F10 in the game, and dull colors get contrast and life.</p>
-  <div class="cta"><a class="btn mag" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl>Download for Windows<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a><a class="btn ghost mag" href="#showcase">Look inside the app</a></div>
-  <p class="meta">Free to use with an account. Pro is one optional payment. Windows 10 and 11, version 4.0.1, 936&nbsp;KB.</p>
-  </div><div class="logo" id="logo"><div><img class="base" src="assets/logo.webp" width="1000" height="988" fetchpriority="high" alt="KNOXS VISION logo: white letters over a dark glass ring"><img class="hat" src="assets/hat.webp" width="460" height="398" alt=""></div></div></div>
+  <h1 class="l-he" lang="he" aria-label="לראות יותר מהמשחק."><span aria-hidden="true"><b style="--i:0">לראות</b></span> <span aria-hidden="true"><b class="tint" style="--i:1">יותר</b></span> <span aria-hidden="true"><b style="--i:2">מהמשחק.</b></span></h1><h1 class="l-en" lang="en" dir="ltr" aria-label="See more of the game."><span aria-hidden="true"><b style="--i:0">See</b></span> <span aria-hidden="true"><b class="tint" style="--i:1">more</b></span> <span aria-hidden="true"><b style="--i:2">of</b></span> <span aria-hidden="true"><b style="--i:3">the</b></span> <span aria-hidden="true"><b style="--i:4">game.</b></span></h1>
+  <p class="lede">KNOXS VISION היא פילטר צבע לכל המסך ב-⁠Windows. בוחרים מצב מוכן, לוחצים F10 בזמן המשחק, והצבעים הדהויים מקבלים ניגודיות וחיים.</p>
+  <div class="cta"><a class="btn mag" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl>הורדה ל-⁠Windows<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a><a class="btn ghost mag" href="#showcase">הצצה לאפליקציה</a></div>
+  <p class="meta">השימוש חינם עם חשבון. Pro הוא תשלום אחד, רק למי שרוצה. ל-⁠Windows 10 ו-⁠11, גרסה 4.0.1, ⁦936&nbsp;KB⁩.</p>
+  </div><div class="logo" id="logo"><div><img class="base" src="assets/logo.webp" width="1000" height="988" fetchpriority="high" alt="הלוגו של KNOXS VISION: אותיות לבנות על טבעת זכוכית כהה"><img class="hat" src="assets/hat.webp" width="460" height="398" alt=""></div></div></div>
 </div></section>
 
 <section class="show" id="showcase"><div class="wrap">
-  <h2 data-r>Pick a part to see it in the app</h2>
+  <h2 data-r>בוחרים חלק ורואים אותו באפליקציה</h2>
   <div class="parts">
     <div data-r>
-      <div class="tabs" role="tablist" aria-label="Parts of the app" aria-orientation="vertical" id="tabs"></div>
-      <p class="fine">Real screenshots of version 4.0.1. The app also has a black look, and English or Hebrew.</p>
+      <div class="tabs" role="tablist" aria-label="חלקי האפליקציה" aria-orientation="vertical" id="tabs"></div>
+      <p class="fine">צילומי מסך אמיתיים של גרסה 4.0.1. באפליקציה יש גם מראה שחור, ואפשר לעבור לעברית בהגדרות.</p>
     </div>
-    <div class="win" role="tabpanel" id="panel" aria-labelledby="tab-color" tabindex="0"><div class="bar" aria-hidden="true"><img src="assets/ring.webp" width="18" height="18" alt="">Knoxs Vision<b><svg viewBox="0 0 12 12" stroke="currentColor"><path d="M1 6h10"/></svg><svg viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="M1.500 1.500h9v9h-9z"/></svg><svg viewBox="0 0 12 12" stroke="currentColor"><path d="M1 1l10 10M11 1L1 11"/></svg></b></div>
-      <div class="pic" id="view" data-part="color"><img src="shots/light-blue-color.webp" width="1220" height="840" alt="The Color and Presets page of KNOXS VISION with the Vivid preset switched on"></div></div>
+    <div class="win" role="tabpanel" id="panel" aria-labelledby="tab-color" tabindex="0"><div class="bar" dir="ltr" aria-hidden="true"><img src="assets/ring.webp" width="18" height="18" alt="">Knoxs Vision<b><svg viewBox="0 0 12 12" stroke="currentColor"><path d="M1 6h10"/></svg><svg viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="M1.500 1.500h9v9h-9z"/></svg><svg viewBox="0 0 12 12" stroke="currentColor"><path d="M1 1l10 10M11 1L1 11"/></svg></b></div>
+      <div class="pic" id="view" data-part="color"><img src="shots/light-blue-color.webp" width="1220" height="840" alt="עמוד הצבעים והמצבים של KNOXS VISION כשהמצב Vivid פעיל"></div></div>
   </div>
 </div></section>
 
 <section class="facts"><div class="wrap">
-  <h2 data-r>It changes the screen, not the game.</h2>
+  <h2 data-r>משנה את המסך, לא את המשחק.</h2>
   <dl data-r>
-    <div><dt>What it touches</dt><dd>Screen colors, your graphics driver’s vibrance setting, and Windows settings such as the power plan and Game Mode.</dd></div>
-    <div><dt>What it leaves alone</dt><dd>Game files and game memory. The crosshair is a separate click-through window drawn above the game.</dd></div>
-    <div><dt>What we can’t promise</dt><dd>Every game sets its own rules. Safe Mode locks brightening for ROB RUN, but no app can guarantee you won’t be banned.</dd></div>
+    <div><dt>במה היא נוגעת</dt><dd>צבעי המסך, הגדרת רוויית הצבע בכרטיס המסך, והגדרות Windows כמו תוכנית צריכת החשמל ומצב משחק.</dd></div>
+    <div><dt>במה היא לא נוגעת</dt><dd>קבצי המשחק והזיכרון שלו. הכוונת היא חלון נפרד שמצויר מעל המשחק, והעכבר עובר דרכו.</dd></div>
+    <div><dt>מה אי אפשר להבטיח</dt><dd>לכל משחק יש כללים משלו. Safe Mode נועל את ההבהרה עבור ROB RUN, אבל שום אפליקציה לא יכולה להבטיח שלא תהיה חסימה.</dd></div>
   </dl>
 </div></section>
 
 <section class="plan" id="membership"><div class="wrap">
-  <div class="mid"><h2 data-r>Free is a full app. Pro goes further.</h2><p class="lede" data-r>Start free. Upgrade once if you want all of it.</p>
+  <div class="mid"><h2 data-r>החינמית היא אפליקציה מלאה. Pro הולך רחוק יותר.</h2><p class="lede" data-r>מתחילים בחינם. משדרגים פעם אחת אם רוצים הכול.</p>
     <div class="gar" aria-hidden="true"><img src="assets/garland.webp" width="1700" height="442" alt="" loading="lazy"><i style="left:7.23%;top:25.48%;--d:-0.0s"></i><i style="left:11.11%;top:35.96%;--d:-1.4s"></i><i style="left:14.64%;top:41.91%;--d:-0.2s"></i><i style="left:18.78%;top:46.74%;--d:-1.6s"></i><i style="left:22.1%;top:52.49%;--d:-0.4s"></i><i style="left:25.85%;top:51.84%;--d:-1.8s"></i><i style="left:30.01%;top:54.53%;--d:-0.6s"></i><i style="left:33.33%;top:49.03%;--d:-2.0s"></i><i style="left:36.81%;top:45.3%;--d:-0.8s"></i><i style="left:40.65%;top:44.31%;--d:-2.2s"></i><i style="left:44.06%;top:34.65%;--d:-1.0s"></i><i style="left:48.62%;top:24.77%;--d:-2.4s"></i><i style="left:52.27%;top:21.27%;--d:-1.2s"></i><i style="left:55.9%;top:32.1%;--d:-0.0s"></i><i style="left:59.24%;top:43.54%;--d:-1.4s"></i><i style="left:63.16%;top:49.27%;--d:-0.2s"></i><i style="left:67.13%;top:52.45%;--d:-1.6s"></i><i style="left:70.7%;top:49.67%;--d:-0.4s"></i><i style="left:73.73%;top:56.13%;--d:-1.8s"></i><i style="left:78.18%;top:54.62%;--d:-0.6s"></i><i style="left:81.15%;top:47.37%;--d:-2.0s"></i><i style="left:85.52%;top:37.79%;--d:-0.8s"></i><i style="left:88.72%;top:36.65%;--d:-2.2s"></i><i style="left:92.83%;top:24.23%;--d:-1.0s"></i></div></div>
   <div class="cards">
-    <article class="card" data-r><h3>Free</h3><p class="price">0&nbsp;₪</p><p class="sub">For as long as you use the app.</p>
-      <ul><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>All 10 sliders, up to 30% each way</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>The Tactical preset and 3 of your own</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Live tone curve and hotkeys</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Three Windows FPS boosts</li></ul>
-      <a class="btn ghost" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl>Download free<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a></article>
-    <article class="card p" data-r style="--n:1"><h3>Pro</h3><p class="price">20&nbsp;₪</p><p class="sub">One payment. No subscription.</p>
-      <ul><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Everything in Free</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>The full slider range, ±100%</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>All 7 built-in presets, always on</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Crosshair on your screen</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>30 presets of your own and More FPS</li></ul>
-      <a class="btn" href="https://discord.gg/VwN5jX99zs">Ask about Pro on Discord<i class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M12.500 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24"><path d="M5 12h13M12.500 6l6 6-6 6"/></svg></i></a></article>
+    <article class="card" data-r><h3>חינם</h3><p class="price">0&nbsp;₪</p><p class="sub">לכל זמן השימוש באפליקציה.</p>
+      <ul><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כל 10 הסליידרים, עד 30% לכל כיוון</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>המצב Tactical ועוד 3 מצבים אישיים</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>עקומת גוונים חיה וקיצורי מקלדת</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>שלושה שיפורי FPS ב-⁠Windows</li></ul>
+      <a class="btn ghost" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl>הורדה בחינם<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a></article>
+    <article class="card p" data-r style="--n:1"><h3>Pro</h3><p class="price">20&nbsp;₪</p><p class="sub">תשלום אחד. בלי מנוי מתחדש.</p>
+      <ul><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כל מה שיש בחינם</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>הטווח המלא של הסליידרים, ±100%</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כל 7 המצבים המובנים, בלי הגבלת זמן</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כוונת על המסך</li><li><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>30 מצבים אישיים ו-⁠More FPS</li></ul>
+      <a class="btn" href="https://discord.gg/VwN5jX99zs">שאלות על Pro בדיסקורד<i class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M12.500 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24"><path d="M5 12h13M12.500 6l6 6-6 6"/></svg></i></a></article>
   </div>
   <div class="gifts" aria-hidden="true"><img src="assets/gifts.webp" width="900" height="504" alt="" loading="lazy"><img src="assets/gifts.webp" width="900" height="504" alt="" loading="lazy"></div>
   <div class="side">
-    <div data-r><h2>Free shows you the filter. <em>Pro takes the limits off.</em></h2><p class="lede">Every line in the table is something you can check inside the app.</p>
-      <ul class="how"><li>Open a ticket on the Membership page in the app and pay with Bit or PayBox.</li><li>A person on the Knoxs team checks the payment and opens Pro on your account.</li><li>Nothing renews, so there is nothing to cancel. For a refund, ask the team on Discord.</li><li>Pro works on one PC. The team can move it for you.</li></ul></div>
-    <div class="tab" data-r><table><thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead><tbody><tr><th scope="row">Color filter with all 10 sliders</th><td>±30%</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Full ±100%</td></tr><tr><th scope="row">Built-in presets</th><td>Tactical</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>All 7</td></tr><tr><th scope="row">Try a Pro preset</th><td>10 seconds</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Always on</td></tr><tr><th scope="row">Your own saved presets</th><td>3</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>30</td></tr><tr><th scope="row">Windows FPS boosts</th><td>3</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>3 + More FPS</td></tr><tr><th scope="row">Custom crosshair</th><td>Preview</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Yes</td></tr><tr><th scope="row">Live tone curve and hotkeys</th><td>Yes</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Yes</td></tr><tr><th scope="row">Safe Mode, themes, Christmas Edition</th><td>Yes</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>Yes</td></tr></tbody></table></div>
+    <div data-r><h2>החינם מראה את הפילטר. <em>Pro מוריד את ההגבלות.</em></h2><p class="lede">כל שורה בטבלה אפשר לבדוק בתוך האפליקציה.</p>
+      <ul class="how"><li>פותחים פנייה בעמוד המנוי באפליקציה ומשלמים בביט או בפייבוקס.</li><li>אדם מצוות Knoxs בודק את התשלום ופותח Pro בחשבון.</li><li>שום דבר לא מתחדש, אז אין מה לבטל. להחזר כספי פונים לצוות בדיסקורד.</li><li>Pro עובד על מחשב אחד. הצוות יכול להעביר אותו למחשב אחר.</li></ul></div>
+    <div class="tab" data-r><table><thead><tr><th scope="col"><span class="sr">תכונה</span></th><th scope="col">חינם</th><th scope="col">Pro</th></tr></thead><tbody><tr><th scope="row">פילטר צבע עם כל 10 הסליידרים</th><td>±30%</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>מלא ±100%</td></tr><tr><th scope="row">מצבים מובנים</th><td>Tactical</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כל ה-⁠7</td></tr><tr><th scope="row">ניסיון של מצב Pro</th><td>10 שניות</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>תמיד</td></tr><tr><th scope="row">מצבים אישיים שמורים</th><td>3</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>30</td></tr><tr><th scope="row">שיפורי FPS ב-⁠Windows</th><td>3</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>3 וגם More FPS</td></tr><tr><th scope="row">כוונת אישית</th><td>תצוגה בלבד</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כן</td></tr><tr><th scope="row">עקומת גוונים חיה וקיצורי מקלדת</th><td>כן</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כן</td></tr><tr><th scope="row">Safe Mode, ערכות צבע, מהדורת כריסמס</th><td>כן</td><td><svg class="ck" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>כן</td></tr></tbody></table></div>
   </div>
 </div></section>
 
 <section class="setup" id="setup"><div class="wrap two">
-  <div data-r><h2>Set it up</h2><ol class="steps">
-    <li><b>1</b><div><h3>Download the ZIP</h3><p>One file, 936&nbsp;KB.</p></div></li>
-    <li><b>2</b><div><h3>Extract it</h3><p>Right-click the ZIP and choose Extract All.</p></div></li>
-    <li><b>3</b><div><h3>Run it on Windows</h3><p>Open <span class="mono">Knoxs Vision.exe</span>. It adds itself to your desktop and Start menu, then asks you to create a free account.</p></div></li>
-  </ol><p class="fine">Windows may show “Windows protected your PC” because the app has no paid code-signing certificate. Check the SHA-256 value first. If it matches, choose More info, then Run anyway.</p><p class="fine">Coming from version 3.6 or older? Those versions can’t update themselves any more. Download this ZIP once, and later updates arrive inside the app.</p></div>
-  <div id="verify" data-r><h2>Check your download</h2>
-    <label for="sha">SHA-256 of KNOXS_VISION_v4.0.1_Win64.zip</label><output class="sum mono" id="sha">c3ab4e309f287dcfaa30c915279d22a56c97f95931687a0fd60efd93da1b9407</output>
-    <button class="btn ghost" type="button" data-copy="sha">Copy the value</button>
-    <p style="margin:28px 0 0"><label for="cmd">Run this in PowerShell, in the folder with the ZIP</label></p><output class="sum mono" id="cmd">Get-FileHash .\KNOXS_VISION_v4.0.1_Win64.zip -Algorithm SHA256</output>
-    <button class="btn ghost" type="button" data-copy="cmd">Copy the command</button>
-    <p class="fine">Both values must be the same. A match means the file was not changed on its way to you. It does not prove by itself that a program is safe, and it only helps when you compare it with a value from a place you trust.</p>
+  <div data-r><h2>איך מתקינים</h2><ol class="steps">
+    <li><b>1</b><div><h3>מורידים את ה-⁠ZIP</h3><p>קובץ אחד, ⁦936&nbsp;KB⁩.</p></div></li>
+    <li><b>2</b><div><h3>מחלצים אותו</h3><p>לחיצה ימנית על ה-⁠ZIP ואז "חלץ הכל" (Extract All).</p></div></li>
+    <li><b>3</b><div><h3>מפעילים ב-⁠Windows</h3><p>פותחים את <span class="mono">Knoxs Vision.exe</span>. האפליקציה מוסיפה את עצמה לשולחן העבודה ולתפריט התחל, ואז מבקשת ליצור חשבון חינם.</p></div></li>
+  </ol><p class="fine">ייתכן שתופיע ההודעה "Windows protected your PC", כי לאפליקציה אין תעודת חתימה בתשלום. קודם בודקים את ערך ה-⁠SHA-256. אם הוא זהה, בוחרים More info ואז Run anyway.</p><p class="fine">יש לכם גרסה 3.6 או ישנה יותר? הגרסאות האלה כבר לא מתעדכנות לבד. מורידים את ה-⁠ZIP הזה פעם אחת, והעדכונים הבאים יגיעו בתוך האפליקציה.</p></div>
+  <div id="verify" data-r><h2>בדיקת הקובץ שהורדתם</h2>
+    <label for="sha">ערך SHA-256 של KNOXS_VISION_v4.0.1_Win64.zip</label><output class="sum mono" id="sha">4842cceb894d34dbae2d61bbf525597c25ff5f49336b7347aa5882c7e3814619</output>
+    <button class="btn ghost" type="button" data-copy="sha">העתקת הערך</button>
+    <p style="margin:28px 0 0"><label for="cmd">מריצים את זה ב-⁠PowerShell, בתיקייה שבה נמצא ה-⁠ZIP</label></p><output class="sum mono" id="cmd">Get-FileHash .\KNOXS_VISION_v4.0.1_Win64.zip -Algorithm SHA256</output>
+    <button class="btn ghost" type="button" data-copy="cmd">העתקת הפקודה</button>
+    <p class="fine">שני הערכים חייבים להיות זהים. התאמה אומרת שהקובץ לא השתנה בדרך אליכם. היא לא מוכיחה לבדה שתוכנה בטוחה, והיא עוזרת רק כשמשווים לערך ממקור שסומכים עליו.</p>
     <p class="fine"><a href="SHA256SUMS.txt">SHA256SUMS.txt</a></p></div>
 </div></section>
 
 <section class="join" id="community"><div class="wrap"><div class="sea">
   <img class="deep" src="assets/ring.webp" width="460" height="460" alt="" loading="lazy" aria-hidden="true">
-  <div class="glass" data-r><h2>Put KNOXS on your desktop.</h2><p>One small download. Open it once and it adds itself to your desktop and Start menu. You can remove it from Windows Settings whenever you want.</p>
-    <a class="btn mag silver" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl>Download for Windows<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a></div>
-  <p class="say">Support, Pro tickets and news</p>
-  <nav class="dock" aria-label="KNOXS online"><a class="dc" href="https://discord.gg/VwN5jX99zs" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 12h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H25l-8 7v-7h-7a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z"/><circle cx="17" cy="23" r="2.300" class="f"/><circle cx="24" cy="23" r="2.300" class="f"/><circle cx="31" cy="23" r="2.300" class="f"/></svg><span>Discord</span></a><a class="ig" href="https://www.instagram.com/knoxsvisionapp/" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 17a4 4 0 0 1 4-4h5l3-4h8l3 4h5a4 4 0 0 1 4 4v17a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z"/><circle cx="24" cy="25" r="7"/></svg><span>Instagram</span></a><a class="kx" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl2><img src="assets/ring.webp" width="46" height="46" alt=""><span>Download</span></a><a class="tt" href="https://www.tiktok.com/@knoxsvisionapp1.0" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 10h26a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z"/><path d="M20 17.500l11 6.500-11 6.500z" class="f"/></svg><span>TikTok</span></a></nav>
+  <div class="glass" data-r><h2>KNOXS על שולחן העבודה שלכם.</h2><p>הורדה אחת קטנה. פותחים פעם אחת, והאפליקציה מוסיפה את עצמה לשולחן העבודה ולתפריט התחל. אפשר להסיר אותה בכל רגע דרך הגדרות Windows.</p>
+    <a class="btn mag silver" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl>הורדה ל-⁠Windows<i class="go dn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg><svg viewBox="0 0 24 24"><path d="M12 4v13M6 11.500l6 6 6-6"/></svg></i></a></div>
+  <p class="say">תמיכה, פניות על Pro ועדכונים</p>
+  <nav class="dock" aria-label="KNOXS ברשת"><a class="dc" href="https://discord.gg/VwN5jX99zs" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 12h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H25l-8 7v-7h-7a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z"/><circle cx="17" cy="23" r="2.300" class="f"/><circle cx="24" cy="23" r="2.300" class="f"/><circle cx="31" cy="23" r="2.300" class="f"/></svg><span>דיסקורד</span></a><a class="ig" href="https://www.instagram.com/knoxsvisionapp/" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 17a4 4 0 0 1 4-4h5l3-4h8l3 4h5a4 4 0 0 1 4 4v17a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z"/><circle cx="24" cy="25" r="7"/></svg><span>אינסטגרם</span></a><a class="kx" href="KNOXS_VISION_v4.0.1_Win64.zip" download data-dl2><img src="assets/ring.webp" width="46" height="46" alt=""><span>הורדה</span></a><a class="tt" href="https://www.tiktok.com/@knoxsvisionapp1.0" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 10h26a4 4 0 0 1 4 4v20a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z"/><path d="M20 17.500l11 6.500-11 6.500z" class="f"/></svg><span>טיקטוק</span></a></nav>
 </div></div></section>
 </main>
 
 <footer><div class="wrap">
   <div class="fgrid">
-    <div><h3>KNOXS VISION 4.0.1</h3><p class="notice">KNOXS VISION does not guarantee immunity from game bans or anti-cheat enforcement. Users are responsible for reviewing and following the terms of service and rules of every game they play.</p></div>
-    <nav aria-label="Footer"><h3>Pages</h3><a href="#showcase">In the app</a><br><a href="#membership">Free and Pro</a><br><a href="#setup">Setup</a><br><a href="#verify">Verify the download</a></nav>
-    <div><h3>Help and social</h3><a href="https://discord.gg/VwN5jX99zs">Discord support</a><br><a href="https://www.instagram.com/knoxsvisionapp/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.tiktok.com/@knoxsvisionapp1.0" target="_blank" rel="noopener">TikTok</a><br><button class="snowbtn" type="button" data-xmas><i></i>Christmas Edition</button></div>
+    <div><h3>KNOXS VISION 4.0.1</h3><p class="notice">KNOXS VISION לא מבטיחה חסינות מחסימות במשחקים או מאכיפה של מערכות נגד רמאות. המשתמשים אחראים לקרוא ולקיים את תנאי השימוש והכללים של כל משחק שהם משחקים.</p></div>
+    <nav aria-label="תחתית האתר"><h3>עמודים</h3><a href="#showcase">בתוך האפליקציה</a><br><a href="#membership">חינם ו-⁠Pro</a><br><a href="#setup">התקנה</a><br><a href="#verify">אימות ההורדה</a></nav>
+    <div><h3>עזרה ורשתות</h3><a href="https://discord.gg/VwN5jX99zs">תמיכה בדיסקורד</a><br><a href="https://www.instagram.com/knoxsvisionapp/" target="_blank" rel="noopener">אינסטגרם</a><br><a href="https://www.tiktok.com/@knoxsvisionapp1.0" target="_blank" rel="noopener">טיקטוק</a><br><button class="snowbtn" type="button" data-xmas><i></i>מהדורת כריסמס</button></div>
   </div>
-  <details><summary>What your account stores</summary><p>Your username, a scrambled (hashed) password, and a hashed ID of your PC so Pro stays on one computer. The server also keeps a sign-in history for up to 180 days and, after a failed sign-in, a short hash of the network address for 7 days. The app does not ask for your email or phone number. Pro tickets include the name on your Bit or PayBox payment. To delete your account, ask on Discord. The online counter in the app shows only how many people are online, never who. This website has no tracking and only remembers in this browser if you turned Christmas Edition off.</p></details>
+  <details><summary>מה נשמר בחשבון שלכם</summary><p>שם המשתמש, סיסמה מעורבלת (hash) ומזהה מעורבל של המחשב, כדי ש-⁠Pro יישאר על מחשב אחד. השרת שומר גם היסטוריית התחברויות עד 180 יום, ואחרי ניסיון התחברות שנכשל הוא שומר hash קצר של כתובת הרשת ל-⁠7 ימים. האפליקציה לא מבקשת אימייל או מספר טלפון. פניות על Pro כוללות את השם שמופיע בתשלום בביט או בפייבוקס. למחיקת החשבון פונים בדיסקורד. מונה המחוברים באפליקציה מראה רק כמה אנשים מחוברים, אף פעם לא מי. באתר הזה אין מעקב. הוא זוכר בדפדפן הזה רק את השפה שבחרתם ואם כיביתם את מהדורת הכריסמס.</p></details>
 </div></footer>
 <p class="sr" id="say" aria-live="polite"></p>
 
 <script>
 {
+const EN={"דילוג לתוכן": "Skip to content", "KNOXS VISION, חזרה למעלה": "KNOXS VISION, back to top", "ראשי": "Main", "בתוך האפליקציה": "In the app", "חינם ו-⁠Pro": "Free and Pro", "התקנה": "Setup", "אימות הקובץ": "Verify", "מהדורת כריסמס": "Christmas Edition", "הורדה": "Download", "תפריט": "Menu", "תפריט נייד": "Mobile", "הורדת ZIP": "Download ZIP", "KNOXS VISION היא פילטר צבע לכל המסך ב-⁠Windows. בוחרים מצב מוכן, לוחצים F10 בזמן המשחק, והצבעים הדהויים מקבלים ניגודיות וחיים.": "KNOXS VISION is a color filter for your whole Windows screen. Pick a preset, press F10 in the game, and dull colors get contrast and life.", "הורדה ל-⁠Windows": "Download for Windows", "הצצה לאפליקציה": "Look inside the app", "השימוש חינם עם חשבון. Pro הוא תשלום אחד, רק למי שרוצה. ל-⁠Windows 10 ו-⁠11, גרסה 4.0.1, ⁦936&nbsp;KB⁩.": "Free to use with an account. Pro is one optional payment. Windows 10 and 11, version 4.0.1, 936&nbsp;KB.", "הלוגו של KNOXS VISION: אותיות לבנות על טבעת זכוכית כהה": "KNOXS VISION logo: white letters over a dark glass ring", "בוחרים חלק ורואים אותו באפליקציה": "Pick a part to see it in the app", "חלקי האפליקציה": "Parts of the app", "צילומי מסך אמיתיים של גרסה 4.0.1. באפליקציה יש גם מראה שחור, ואפשר לעבור לעברית בהגדרות.": "Real screenshots of version 4.0.1. The app also has a black look, and English or Hebrew.", "עמוד הצבעים והמצבים של KNOXS VISION כשהמצב Vivid פעיל": "The Color and Presets page of KNOXS VISION with the Vivid preset switched on", "משנה את המסך, לא את המשחק.": "It changes the screen, not the game.", "במה היא נוגעת": "What it touches", "צבעי המסך, הגדרת רוויית הצבע בכרטיס המסך, והגדרות Windows כמו תוכנית צריכת החשמל ומצב משחק.": "Screen colors, your graphics driver’s vibrance setting, and Windows settings such as the power plan and Game Mode.", "במה היא לא נוגעת": "What it leaves alone", "קבצי המשחק והזיכרון שלו. הכוונת היא חלון נפרד שמצויר מעל המשחק, והעכבר עובר דרכו.": "Game files and game memory. The crosshair is a separate click-through window drawn above the game.", "מה אי אפשר להבטיח": "What we can’t promise", "לכל משחק יש כללים משלו. Safe Mode נועל את ההבהרה עבור ROB RUN, אבל שום אפליקציה לא יכולה להבטיח שלא תהיה חסימה.": "Every game sets its own rules. Safe Mode locks brightening for ROB RUN, but no app can guarantee you won’t be banned.", "החינמית היא אפליקציה מלאה. Pro הולך רחוק יותר.": "Free is a full app. Pro goes further.", "מתחילים בחינם. משדרגים פעם אחת אם רוצים הכול.": "Start free. Upgrade once if you want all of it.", "חינם": "Free", "לכל זמן השימוש באפליקציה.": "For as long as you use the app.", "כל 10 הסליידרים, עד 30% לכל כיוון": "All 10 sliders, up to 30% each way", "המצב Tactical ועוד 3 מצבים אישיים": "The Tactical preset and 3 of your own", "עקומת גוונים חיה וקיצורי מקלדת": "Live tone curve and hotkeys", "שלושה שיפורי FPS ב-⁠Windows": "Three Windows FPS boosts", "הורדה בחינם": "Download free", "תשלום אחד. בלי מנוי מתחדש.": "One payment. No subscription.", "כל מה שיש בחינם": "Everything in Free", "הטווח המלא של הסליידרים, ±100%": "The full slider range, ±100%", "כל 7 המצבים המובנים, בלי הגבלת זמן": "All 7 built-in presets, always on", "כוונת על המסך": "Crosshair on your screen", "30 מצבים אישיים ו-⁠More FPS": "30 presets of your own and More FPS", "שאלות על Pro בדיסקורד": "Ask about Pro on Discord", "החינם מראה את הפילטר.": "Free shows you the filter.", "Pro מוריד את ההגבלות.": "Pro takes the limits off.", "כל שורה בטבלה אפשר לבדוק בתוך האפליקציה.": "Every line in the table is something you can check inside the app.", "פותחים פנייה בעמוד המנוי באפליקציה ומשלמים בביט או בפייבוקס.": "Open a ticket on the Membership page in the app and pay with Bit or PayBox.", "אדם מצוות Knoxs בודק את התשלום ופותח Pro בחשבון.": "A person on the Knoxs team checks the payment and opens Pro on your account.", "שום דבר לא מתחדש, אז אין מה לבטל. להחזר כספי פונים לצוות בדיסקורד.": "Nothing renews, so there is nothing to cancel. For a refund, ask the team on Discord.", "Pro עובד על מחשב אחד. הצוות יכול להעביר אותו למחשב אחר.": "Pro works on one PC. The team can move it for you.", "תכונה": "Feature", "פילטר צבע עם כל 10 הסליידרים": "Color filter with all 10 sliders", "מלא ±100%": "Full ±100%", "מצבים מובנים": "Built-in presets", "כל ה-⁠7": "All 7", "ניסיון של מצב Pro": "Try a Pro preset", "10 שניות": "10 seconds", "תמיד": "Always on", "מצבים אישיים שמורים": "Your own saved presets", "שיפורי FPS ב-⁠Windows": "Windows FPS boosts", "3 וגם More FPS": "3 + More FPS", "כוונת אישית": "Custom crosshair", "תצוגה בלבד": "Preview", "כן": "Yes", "Safe Mode, ערכות צבע, מהדורת כריסמס": "Safe Mode, themes, Christmas Edition", "איך מתקינים": "Set it up", "מורידים את ה-⁠ZIP": "Download the ZIP", "קובץ אחד, ⁦936&nbsp;KB⁩.": "One file, 936&nbsp;KB.", "מחלצים אותו": "Extract it", "לחיצה ימנית על ה-⁠ZIP ואז \"חלץ הכל\" (Extract All).": "Right-click the ZIP and choose Extract All.", "מפעילים ב-⁠Windows": "Run it on Windows", "פותחים את": "Open", ". האפליקציה מוסיפה את עצמה לשולחן העבודה ולתפריט התחל, ואז מבקשת ליצור חשבון חינם.": ". It adds itself to your desktop and Start menu, then asks you to create a free account.", "ייתכן שתופיע ההודעה \"Windows protected your PC\", כי לאפליקציה אין תעודת חתימה בתשלום. קודם בודקים את ערך ה-⁠SHA-256. אם הוא זהה, בוחרים More info ואז Run anyway.": "Windows may show “Windows protected your PC” because the app has no paid code-signing certificate. Check the SHA-256 value first. If it matches, choose More info, then Run anyway.", "יש לכם גרסה 3.6 או ישנה יותר? הגרסאות האלה כבר לא מתעדכנות לבד. מורידים את ה-⁠ZIP הזה פעם אחת, והעדכונים הבאים יגיעו בתוך האפליקציה.": "Coming from version 3.6 or older? Those versions can’t update themselves any more. Download this ZIP once, and later updates arrive inside the app.", "בדיקת הקובץ שהורדתם": "Check your download", "ערך SHA-256 של KNOXS_VISION_v4.0.1_Win64.zip": "SHA-256 of KNOXS_VISION_v4.0.1_Win64.zip", "העתקת הערך": "Copy the value", "מריצים את זה ב-⁠PowerShell, בתיקייה שבה נמצא ה-⁠ZIP": "Run this in PowerShell, in the folder with the ZIP", "העתקת הפקודה": "Copy the command", "שני הערכים חייבים להיות זהים. התאמה אומרת שהקובץ לא השתנה בדרך אליכם. היא לא מוכיחה לבדה שתוכנה בטוחה, והיא עוזרת רק כשמשווים לערך ממקור שסומכים עליו.": "Both values must be the same. A match means the file was not changed on its way to you. It does not prove by itself that a program is safe, and it only helps when you compare it with a value from a place you trust.", "KNOXS על שולחן העבודה שלכם.": "Put KNOXS on your desktop.", "הורדה אחת קטנה. פותחים פעם אחת, והאפליקציה מוסיפה את עצמה לשולחן העבודה ולתפריט התחל. אפשר להסיר אותה בכל רגע דרך הגדרות Windows.": "One small download. Open it once and it adds itself to your desktop and Start menu. You can remove it from Windows Settings whenever you want.", "תמיכה, פניות על Pro ועדכונים": "Support, Pro tickets and news", "KNOXS ברשת": "KNOXS online", "דיסקורד": "Discord", "אינסטגרם": "Instagram", "טיקטוק": "TikTok", "KNOXS VISION לא מבטיחה חסינות מחסימות במשחקים או מאכיפה של מערכות נגד רמאות. המשתמשים אחראים לקרוא ולקיים את תנאי השימוש והכללים של כל משחק שהם משחקים.": "KNOXS VISION does not guarantee immunity from game bans or anti-cheat enforcement. Users are responsible for reviewing and following the terms of service and rules of every game they play.", "תחתית האתר": "Footer", "עמודים": "Pages", "אימות ההורדה": "Verify the download", "עזרה ורשתות": "Help and social", "תמיכה בדיסקורד": "Discord support", "מה נשמר בחשבון שלכם": "What your account stores", "שם המשתמש, סיסמה מעורבלת (hash) ומזהה מעורבל של המחשב, כדי ש-⁠Pro יישאר על מחשב אחד. השרת שומר גם היסטוריית התחברויות עד 180 יום, ואחרי ניסיון התחברות שנכשל הוא שומר hash קצר של כתובת הרשת ל-⁠7 ימים. האפליקציה לא מבקשת אימייל או מספר טלפון. פניות על Pro כוללות את השם שמופיע בתשלום בביט או בפייבוקס. למחיקת החשבון פונים בדיסקורד. מונה המחוברים באפליקציה מראה רק כמה אנשים מחוברים, אף פעם לא מי. באתר הזה אין מעקב. הוא זוכר בדפדפן הזה רק את השפה שבחרתם ואם כיביתם את מהדורת הכריסמס.": "Your username, a scrambled (hashed) password, and a hashed ID of your PC so Pro stays on one computer. The server also keeps a sign-in history for up to 180 days and, after a failed sign-in, a short hash of the network address for 7 days. The app does not ask for your email or phone number. Pro tickets include the name on your Bit or PayBox payment. To delete your account, ask on Discord. The online counter in the app shows only how many people are online, never who. This website has no tracking and only remembers in this browser your language and if you turned Christmas Edition off.", "מצבי צבע": "Color Presets", "בוחרים מראה מוכן או בונים אחד משלכם מעשרה סליידרים. לחיצה כפולה על סליידר מאפסת אותו, ואת התוצאה שומרים כמצב אישי.": "Choose a ready-made look or build your own from ten sliders. Double-click a slider to reset it, then save the result as your preset.", "עמוד הצבעים והמצבים": "The Color and Presets page", "עקומת גוונים חיה": "Live Tone Curve", "רואים מה הפילטר עושה לגוונים כהים, בינוניים ובהירים, באדום, בירוק ובכחול, תוך כדי הזזת סליידר.": "See what the filter does to dark, middle and bright tones, for red, green and blue, while you move a slider.", "עמוד העקומה החיה עם קווים באדום, ירוק וכחול": "The Live Curve page with red, green and blue lines", "שיפור FPS": "FPS Boost", "משנה את תוכנית צריכת החשמל של Windows, את מצב המשחק ואת ההקלטה ברקע. השיפור תלוי במחשב ובמשחק.": "Switches the Windows power plan, Game Mode and background recording. The gain depends on your PC and game.", "עמוד שיפור ה-⁠FPS עם מתגים של Windows": "The FPS Boost page with Windows switches", "כוונת בהתאמה אישית": "Custom Crosshair", "שמונה צורות, תשעה צבעים, גודל, מרווח, עובי ומיקום. התצוגה המקדימה בחינם, ו-⁠Pro מציג אותה על המסך במשחקים בחלון או ללא מסגרת.": "Eight shapes, nine colors, size, gap, thickness and position. Preview it for free; Pro shows it on the screen in windowed and borderless games.", "עמוד הכוונת עם תצוגה מקדימה חיה": "The Crosshair page with a live preview", "הועתק": "Copied", "מסומן, לחצו Ctrl+C": "Selected, press Ctrl+C", "ההורדה התחילה": "Download started", "KNOXS VISION - פילטר צבע למשחקים ב-Windows": "KNOXS VISION - color filter for PC games"};
+for(const k in EN)if(k.includes('&nbsp;')){EN[k.replaceAll('&nbsp;','\u00a0')]=EN[k].replaceAll('&nbsp;','\u00a0')}
+const T=s=>document.documentElement.lang==='en'&&EN[s]||s,heb=new Map;   // the page is written in Hebrew, EN holds the English text
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)');
 
 // ---- tabs and theme: both change the real screenshots
 const parts=[
- ['color','Color Presets','Choose a ready-made look or build your own from ten sliders. Double-click a slider to reset it, then save the result as your preset.','The Color and Presets page'],
- ['curve','Live Tone Curve','See what the filter does to dark, middle and bright tones, for red, green and blue, while you move a slider.','The Live Curve page with red, green and blue lines'],
- ['fps','FPS Boost','Switches the Windows power plan, Game Mode and background recording. The gain depends on your PC and game.','The FPS Boost page with Windows switches'],
- ['cross','Custom Crosshair','Eight shapes, nine colors, size, gap, thickness and position. Preview it for free; Pro shows it on the screen in windowed and borderless games.','The Crosshair page with a live preview']];
+ ['color','מצבי צבע','בוחרים מראה מוכן או בונים אחד משלכם מעשרה סליידרים. לחיצה כפולה על סליידר מאפסת אותו, ואת התוצאה שומרים כמצב אישי.','עמוד הצבעים והמצבים'],
+ ['curve','עקומת גוונים חיה','רואים מה הפילטר עושה לגוונים כהים, בינוניים ובהירים, באדום, בירוק ובכחול, תוך כדי הזזת סליידר.','עמוד העקומה החיה עם קווים באדום, ירוק וכחול'],
+ ['fps','שיפור FPS','משנה את תוכנית צריכת החשמל של Windows, את מצב המשחק ואת ההקלטה ברקע. השיפור תלוי במחשב ובמשחק.','עמוד שיפור ה-⁠FPS עם מתגים של Windows'],
+ ['cross','כוונת בהתאמה אישית','שמונה צורות, תשעה צבעים, גודל, מרווח, עובי ומיקום. התצוגה המקדימה בחינם, ו-⁠Pro מציג אותה על המסך במשחקים בחלון או ללא מסגרת.','עמוד הכוונת עם תצוגה מקדימה חיה']];
 let part='color';
 const src=p=>`shots/light-blue-${p}.webp`;
 $('#tabs').innerHTML='<i class="ind" aria-hidden="true"></i>'+parts.map(p=>`<button type="button" role="tab" id="tab-${p[0]}" aria-controls="panel" data-p="${p[0]}"><strong>${p[1]}</strong><span>${p[2]}</span></button>`).join('');
 function swap(box,url,alt){
   const old=box.querySelector('img:not(.out)');
   if(old&&old.getAttribute('src')===url)return;
-  const n=new Image(1220,840);n.alt=alt||old.alt;n.src=url;box.dataset.want=url;
+  const n=new Image(1220,840);n.alt=T(alt||'')||old.alt;n.src=url;box.dataset.want=url;
   const go=()=>{if(box.dataset.want!==url)return;box.prepend(n);box.querySelectorAll('img').forEach(i=>{if(i!==n){i.classList.add('out');setTimeout(()=>i.remove(),calm.matches?0:380)}})};
   n.decode?n.decode().then(go,go):n.onload=go;
 }
@@ -393,7 +413,7 @@ paint();
 $$('.menu nav a').forEach(a=>a.addEventListener('click',()=>$('.menu').open=false));
 
 // ---- copy
-$$('[data-copy]').forEach(b=>{const t=b.textContent;b.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText($('#'+b.dataset.copy).textContent)}catch(e){ok=false;const r=document.createRange();r.selectNodeContents($('#'+b.dataset.copy));getSelection().removeAllRanges();getSelection().addRange(r)}b.textContent=ok?'Copied':'Selected, press Ctrl+C';$('#say').textContent=b.textContent;setTimeout(()=>b.textContent=t,1800)}});
+$$('[data-copy]').forEach(b=>{b.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText($('#'+b.dataset.copy).textContent)}catch(e){ok=false;const r=document.createRange();r.selectNodeContents($('#'+b.dataset.copy));getSelection().removeAllRanges();getSelection().addRange(r)}const n=b.firstChild;n.data=T(ok?'הועתק':'מסומן, לחצו Ctrl+C');$('#say').textContent=n.data;setTimeout(()=>n.data=T(heb.get(n)),1800)}});
 
 
 // ---- pointer, press and hover feedback
@@ -409,7 +429,7 @@ $$('.mag').forEach(b=>{b.onpointermove=e=>{if(still())return;const r=b.getBoundi
 $$('.card').forEach(c=>{c.onpointermove=e=>{if(still())return;const r=c.getBoundingClientRect(),x=(e.clientX-r.x)/r.width,y=(e.clientY-r.y)/r.height;c.style.setProperty('--ry',(x-.5)*5+'deg');c.style.setProperty('--rx',(.5-y)*4+'deg');c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%')};c.onpointerleave=()=>{c.style.removeProperty('--rx');c.style.removeProperty('--ry')}});
 $('.hero').onpointermove=e=>{if(still())return;const l=$('#logo>div');l.style.setProperty('--ry',(e.clientX/innerWidth-.6)*18+'deg');l.style.setProperty('--rx',(.4-e.clientY/innerHeight)*14+'deg')};
 {const p=$('.pill');$$('.links a').forEach(a=>a.onpointerenter=()=>{p.style.cssText=`left:${a.offsetLeft}px;width:${a.offsetWidth}px;opacity:1`});$('.links').onpointerleave=()=>p.style.opacity=0}
-$$('[data-dl]').forEach(a=>{const t=a.firstChild,o=t.data;a.addEventListener('click',()=>{t.data='Download started';$('#say').textContent=t.data;setTimeout(()=>t.data=o,2400)})});
+$$('[data-dl]').forEach(a=>{const t=a.firstChild;a.addEventListener('click',()=>{t.data=T('ההורדה התחילה');$('#say').textContent=t.data;setTimeout(()=>t.data=T(heb.get(t)),2400)})});
 addEventListener('resize',()=>paint());document.fonts&&document.fonts.ready.then(()=>paint());
 
 // ---- sections come in once, when they are reached
@@ -430,6 +450,24 @@ function xmas(){$$('[data-xmas]:not(html)').forEach(b=>b.setAttribute('aria-pres
 $$('[data-xmas]:not(html)').forEach(b=>b.onclick=()=>{const on=root.dataset.xmas!=='1';on?root.dataset.xmas='1':delete root.dataset.xmas;try{localStorage.setItem('knoxs-snow',on?'1':'0')}catch(e){}xmas()});
 {let q;addEventListener('resize',()=>{clearTimeout(q);q=setTimeout(()=>{if(raf)snow()},200)});new MutationObserver(()=>{if(raf)snow()}).observe(root,{attributes:true,attributeFilter:['data-mode']})}
 xmas();
+
+// ---- language: Hebrew first, English with one press, remembered in this browser
+const texts=[],attrs=[];
+{const w=document.createTreeWalker(document.body,4,n=>/^(SCRIPT|STYLE|OUTPUT)$/.test(n.parentNode.nodeName)||n.parentNode.closest('.l-he,.l-en,#lang,#say')||!n.data.trim()?2:1);while(w.nextNode()){const n=w.currentNode;texts.push(n);heb.set(n,n.data)}
+$$('body [aria-label],body [alt],body [title]').forEach(e=>{if(!e.closest('.l-he,.l-en,#lang,#view'))for(const a of['aria-label','alt','title'])if(e.getAttribute(a))attrs.push([e,a,e.getAttribute(a)])})}
+const title=document.title;
+function lang(l,save){
+  root.lang=l;root.dir=l==='en'?'ltr':'rtl';
+  for(const n of texts){const o=heb.get(n),k=o.trim();n.data=o.replace(k,()=>T(k))}
+  for(const[e,a,o]of attrs)e.setAttribute(a,T(o));
+  document.title=T(title);
+  const b=$('#lang');b.textContent=l==='en'?'עברית':'English';b.lang=l==='en'?'he':'en';b.setAttribute('aria-label',l==='en'?'מעבר לעברית':'Switch to English');
+  $('#view img:not(.out)').alt=T(parts.find(p=>p[0]===part)[3]);
+  if(save)try{localStorage.setItem('knoxs-lang',l)}catch(e){}
+  paint();
+}
+$('#lang').onclick=()=>lang(root.lang==='en'?'he':'en',true);
+lang(root.lang,false);
 }
 </script>
 </body>
