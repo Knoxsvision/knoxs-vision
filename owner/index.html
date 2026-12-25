@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src https://ibphmgjccietwtnapbpc.supabase.co; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Knoxs Owner"><meta name="theme-color" content="#0d0f13"><meta name="format-detection" content="telephone=no">
+<title>Knoxs Owner</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="app.css?v=1"></head>
+<body>
+<main id="login" hidden><img src="ring.png" alt="" width="84"><h1>Knoxs Owner</h1><p>האפליקציה הזאת פתוחה רק לבעלים.</p>
+<form id="lf" autocomplete="on"><label for="lu">שם משתמש</label><input id="lu" dir="ltr" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="40" required><label for="lp">סיסמה</label><input id="lp" type="password" dir="ltr" autocomplete="current-password" maxlength="100" required><button class="btn" id="lb">כניסה</button><p id="le" class="err" role="alert"></p></form></main>
+<div id="app" hidden>
+<header><img src="ring.png" alt="" width="30"><b>Knoxs Owner</b><span id="net" role="status"></span><button id="out" type="button">יציאה</button></header>
+<section id="t-home"></section>
+<section id="t-chat" hidden><div id="log" aria-live="polite"></div><div id="chips"></div><form id="cf" class="say"><input id="ci" aria-label="שאלה ל-Knoxs" placeholder="שאל אותי משהו" maxlength="200" enterkeyhint="send"><button class="btn" aria-label="שליחה">שלח</button></form></section>
+<section id="t-tick" hidden></section>
+<section id="t-check" hidden></section>
+<nav><button data-t="home" type="button"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>ראשי</button><button data-t="chat" type="button"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>Knoxs</button><button data-t="tick" type="button"><svg viewBox="0 0 24 24"><path d="M4 7h16v4a2 2 0 000 4v3H4v-3a2 2 0 000-4z"/></svg>כרטיסיות<i id="badge" hidden></i></button><button data-t="check" type="button"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5"/></svg>בדיקה</button></nav></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="ask"><p id="aq"></p><div><button class="btn" id="ay" type="button">כן</button><button class="btn g" id="an" type="button">ביטול</button></div></dialog>
+<script src="app.js?v=1"></script></body></html>
